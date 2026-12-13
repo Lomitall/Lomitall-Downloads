@@ -12,15 +12,15 @@
                           }
             },
     "windows":  {
-                    "version":  "0.4.40",
+                    "version":  "0.5.0",
                     "url":  "https://github.com/Lomitall/Lomitall-Downloads/releases/latest/download/Lomitall.exe",
-                    "sha256":  "d45797c8b86210a4bff0d30029fe42f31fba33350564c3dbbc09559fee0f8178",
-                    "size":  413833416,
-                    "date":  "2026-11-22",
+                    "sha256":  "b89d1ca300259113aab793972047fcdd55527904e2564f467bc5d0db8d70b230",
+                    "size":  98456436,
+                    "date":  "2026-12-13",
                     "notes":  {
-                                  "fr":  "Le bouton de don passe sur Ko-fi (carte bancaire, Apple Pay, Google Pay ou PayPal, sans compte).",
-                                  "en":  "The donation button now uses Ko-fi (card, Apple Pay, Google Pay or PayPal, no account needed).",
-                                  "es":  "El botón de donación ahora usa Ko-fi (tarjeta, Apple Pay, Google Pay o PayPal, sin cuenta)."
+                                  "fr":  "Lomitall Mirroring fait peau neuve : application bien plus légère (94 Mo au lieu de 413 Mo) et plus rapide, basée sur DTMirroring. Nouveau : iPhone et iPad, par AirPlay ou par câble, en plus d\u0027Android.",
+                                  "en":  "Lomitall Mirroring gets a makeover: a much lighter (94 MB instead of 413 MB) and faster app, based on DTMirroring. New: iPhone and iPad, over AirPlay or cable, in addition to Android.",
+                                  "es":  "Lomitall Mirroring se renueva: una aplicación mucho más ligera (94 MB en lugar de 413 MB) y más rápida, basada en DTMirroring. Nuevo: iPhone y iPad, por AirPlay o por cable, además de Android."
                               }
                 }
 }
