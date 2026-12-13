@@ -1,16 +1,4 @@
 {
-    "mac":  {
-                "version":  "0.4.39",
-                "url":  "https://github.com/Lomitall/Lomitall-Downloads/releases/latest/download/Lomitall.dmg",
-                "sha256":  "cef821287288d24cfa0105a34bc2b6a8839aa6c1036123dd142d276466f7c272",
-                "size":  566617772,
-                "date":  "2026-11-12",
-                "notes":  {
-                              "fr":  "Mirroring : en mode Horizontal, le clavier Android ne s\u0027affiche plus par-dessus le jeu quand on écrit ; option « Afficher le clavier du téléphone » pour le retrouver.",
-                              "en":  "Mirroring: in Horizontal mode, the Android keyboard no longer covers the game while typing; new option « Show phone keyboard » to bring it back.",
-                              "es":  "Mirroring: en modo Horizontal, el teclado de Android ya no tapa el juego al escribir; opción « Mostrar el teclado del teléfono » para recuperarlo."
-                          }
-            },
     "windows":  {
                     "version":  "0.5.0",
                     "url":  "https://github.com/Lomitall/Lomitall-Downloads/releases/latest/download/Lomitall.exe",
@@ -22,5 +10,17 @@
                                   "en":  "Lomitall Mirroring gets a makeover: a much lighter (94 MB instead of 413 MB) and faster app, based on DTMirroring. New: iPhone and iPad, over AirPlay or cable, in addition to Android.",
                                   "es":  "Lomitall Mirroring se renueva: una aplicación mucho más ligera (94 MB en lugar de 413 MB) y más rápida, basada en DTMirroring. Nuevo: iPhone y iPad, por AirPlay o por cable, además de Android."
                               }
-                }
+                },
+    "mac":  {
+                "version":  "0.5.0",
+                "url":  "https://github.com/Lomitall/Lomitall-Downloads/releases/latest/download/Lomitall.dmg",
+                "sha256":  "32065826bebea4614f730ffac1d277dfd06d03a4e429ffbd1fd0e00e2fc27d27",
+                "size":  3731787,
+                "date":  "2026-12-13",
+                "notes":  {
+                              "fr":  "Lomitall Mirroring fait peau neuve : application bien plus légère (moins de 4 Mo au lieu de 566 Mo) et plus rapide, basée sur DTMirroring. Android, plus l\u0027iPhone et l\u0027iPad par câble USB, pilotés à la souris et au clavier en Bluetooth.",
+                              "en":  "Lomitall Mirroring gets a makeover: a much lighter (under 4 MB instead of 566 MB) and faster app, based on DTMirroring. Android, plus iPhone and iPad over USB cable, controlled with mouse and keyboard over Bluetooth.",
+                              "es":  "Lomitall Mirroring se renueva: una aplicación mucho más ligera (menos de 4 MB en lugar de 566 MB) y más rápida, basada en DTMirroring. Android, más iPhone y iPad por cable USB, controlados con ratón y teclado por Bluetooth."
+                          }
+            }
 }
