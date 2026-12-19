@@ -1,16 +1,4 @@
 {
-    "windows":  {
-                    "version":  "0.5.0",
-                    "url":  "https://github.com/Lomitall/Lomitall-Downloads/releases/latest/download/Lomitall.exe",
-                    "sha256":  "b89d1ca300259113aab793972047fcdd55527904e2564f467bc5d0db8d70b230",
-                    "size":  98456436,
-                    "date":  "2026-12-13",
-                    "notes":  {
-                                  "fr":  "Lomitall Mirroring fait peau neuve : application bien plus légère (94 Mo au lieu de 413 Mo) et plus rapide, basée sur DTMirroring. Nouveau : iPhone et iPad, par AirPlay ou par câble, en plus d\u0027Android.",
-                                  "en":  "Lomitall Mirroring gets a makeover: a much lighter (94 MB instead of 413 MB) and faster app, based on DTMirroring. New: iPhone and iPad, over AirPlay or cable, in addition to Android.",
-                                  "es":  "Lomitall Mirroring se renueva: una aplicación mucho más ligera (94 MB en lugar de 413 MB) y más rápida, basada en DTMirroring. Nuevo: iPhone y iPad, por AirPlay o por cable, además de Android."
-                              }
-                },
     "mac":  {
                 "version":  "0.5.0",
                 "url":  "https://github.com/Lomitall/Lomitall-Downloads/releases/latest/download/Lomitall.dmg",
@@ -22,5 +10,17 @@
                               "en":  "Lomitall Mirroring gets a makeover: a much lighter (under 4 MB instead of 566 MB) and faster app, based on DTMirroring. Android, plus iPhone and iPad over USB cable, controlled with mouse and keyboard over Bluetooth.",
                               "es":  "Lomitall Mirroring se renueva: una aplicación mucho más ligera (menos de 4 MB en lugar de 566 MB) y más rápida, basada en DTMirroring. Android, más iPhone y iPad por cable USB, controlados con ratón y teclado por Bluetooth."
                           }
-            }
+            },
+    "windows":  {
+                    "version":  "0.5.1",
+                    "url":  "https://github.com/Lomitall/Lomitall-Downloads/releases/latest/download/Lomitall.exe",
+                    "sha256":  "ec2935a5414361aa36ec1ec2f5af118954443c874724ea2b054413f01290c746",
+                    "size":  98454664,
+                    "date":  "2026-12-19",
+                    "notes":  {
+                                  "fr":  "Mirroring plus fluide : plus d\u0027images sautées à tort, encodeur du téléphone en temps réel, et changement de fenêtre (Ctrl+Tab) instantané.",
+                                  "en":  "Smoother mirroring: no more wrongly skipped frames, real-time phone encoder, and instant window switching (Ctrl+Tab).",
+                                  "es":  "Mirroring más fluido: ya no se saltan imágenes por error, codificador del teléfono en tiempo real y cambio de ventana (Ctrl+Tab) instantáneo."
+                              }
+                }
 }
