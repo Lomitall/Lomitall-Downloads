@@ -1,16 +1,4 @@
 {
-    "mac":  {
-                "version":  "0.5.0",
-                "url":  "https://github.com/Lomitall/Lomitall-Downloads/releases/latest/download/Lomitall.dmg",
-                "sha256":  "32065826bebea4614f730ffac1d277dfd06d03a4e429ffbd1fd0e00e2fc27d27",
-                "size":  3731787,
-                "date":  "2026-12-13",
-                "notes":  {
-                              "fr":  "Lomitall Mirroring fait peau neuve : application bien plus légère (moins de 4 Mo au lieu de 566 Mo) et plus rapide, basée sur DTMirroring. Android, plus l\u0027iPhone et l\u0027iPad par câble USB, pilotés à la souris et au clavier en Bluetooth.",
-                              "en":  "Lomitall Mirroring gets a makeover: a much lighter (under 4 MB instead of 566 MB) and faster app, based on DTMirroring. Android, plus iPhone and iPad over USB cable, controlled with mouse and keyboard over Bluetooth.",
-                              "es":  "Lomitall Mirroring se renueva: una aplicación mucho más ligera (menos de 4 MB en lugar de 566 MB) y más rápida, basada en DTMirroring. Android, más iPhone y iPad por cable USB, controlados con ratón y teclado por Bluetooth."
-                          }
-            },
     "windows":  {
                     "version":  "0.5.1",
                     "url":  "https://github.com/Lomitall/Lomitall-Downloads/releases/latest/download/Lomitall.exe",
@@ -22,5 +10,17 @@
                                   "en":  "Smoother mirroring: no more wrongly skipped frames, real-time phone encoder, and instant window switching (Ctrl+Tab).",
                                   "es":  "Mirroring más fluido: ya no se saltan imágenes por error, codificador del teléfono en tiempo real y cambio de ventana (Ctrl+Tab) instantáneo."
                               }
-                }
+                },
+    "mac":  {
+                "version":  "0.5.1",
+                "url":  "https://github.com/Lomitall/Lomitall-Downloads/releases/latest/download/Lomitall.dmg",
+                "sha256":  "f56a2ba610b9287bb76437708b598efd881aee46d32adfe85f13014581308488",
+                "size":  3731803,
+                "date":  "2026-12-19",
+                "notes":  {
+                              "fr":  "Mirroring plus fluide : encodeur du téléphone en temps réel, chaque image envoyée dès qu\u0027elle est prête.",
+                              "en":  "Smoother mirroring: real-time phone encoder, each frame sent as soon as it is ready.",
+                              "es":  "Mirroring más fluido: codificador del teléfono en tiempo real, cada imagen se envía en cuanto está lista."
+                          }
+            }
 }
