@@ -1,16 +1,4 @@
 {
-    "windows":  {
-                    "version":  "0.5.1",
-                    "url":  "https://github.com/Lomitall/Lomitall-Downloads/releases/latest/download/Lomitall.exe",
-                    "sha256":  "ec2935a5414361aa36ec1ec2f5af118954443c874724ea2b054413f01290c746",
-                    "size":  98454664,
-                    "date":  "2026-12-19",
-                    "notes":  {
-                                  "fr":  "Mirroring plus fluide : plus d\u0027images sautées à tort, encodeur du téléphone en temps réel, et changement de fenêtre (Ctrl+Tab) instantané.",
-                                  "en":  "Smoother mirroring: no more wrongly skipped frames, real-time phone encoder, and instant window switching (Ctrl+Tab).",
-                                  "es":  "Mirroring más fluido: ya no se saltan imágenes por error, codificador del teléfono en tiempo real y cambio de ventana (Ctrl+Tab) instantáneo."
-                              }
-                },
     "mac":  {
                 "version":  "0.5.1",
                 "url":  "https://github.com/Lomitall/Lomitall-Downloads/releases/latest/download/Lomitall.dmg",
@@ -22,5 +10,17 @@
                               "en":  "Smoother mirroring: real-time phone encoder, each frame sent as soon as it is ready.",
                               "es":  "Mirroring más fluido: codificador del teléfono en tiempo real, cada imagen se envía en cuanto está lista."
                           }
-            }
+            },
+    "windows":  {
+                    "version":  "0.5.2",
+                    "url":  "https://github.com/Lomitall/Lomitall-Downloads/releases/latest/download/Lomitall.exe",
+                    "sha256":  "3f7a79be91eb6379bd212795ad30f7ac8c845d2a57de914fe07174b9b0a468a5",
+                    "size":  98562899,
+                    "date":  "2026-12-28",
+                    "notes":  {
+                                  "fr":  "iPhone et iPad par câble : le pilote USB s\u0027installe vraiment et les messages disent quoi faire. Image plus fluide. Une fenêtre qui se ferme à l\u0027ouverture se rouvre en qualité réduite, et tous vos clones de DOFUS Touch apparaissent.",
+                                  "en":  "iPhone and iPad by cable: the USB driver now really installs and messages tell you what to do. Smoother picture. A window that closes when opening reopens in reduced quality, and all your DOFUS Touch clones appear.",
+                                  "es":  "iPhone y iPad por cable: el controlador USB ahora se instala de verdad y los mensajes indican qué hacer. Imagen más fluida. Una ventana que se cierra al abrirse se vuelve a abrir con calidad reducida, y aparecen todos tus clones de DOFUS Touch."
+                              }
+                }
 }
