@@ -1,16 +1,4 @@
 {
-    "mac":  {
-                "version":  "0.5.2",
-                "url":  "https://github.com/Lomitall/Lomitall-Downloads/releases/latest/download/Lomitall.dmg",
-                "sha256":  "eead5d3dc1fc8f63319efd88a08ec06cc14a3ec1c294215d8db0b5291670e091",
-                "size":  3749603,
-                "date":  "2026-12-28",
-                "notes":  {
-                              "fr":  "Si une fenêtre se ferme toute seule à l\u0027ouverture, elle se rouvre en qualité réduite ; si elle se referme, la cause exacte s\u0027affiche. Tous vos clones de DOFUS Touch apparaissent, même ceux d\u0027un autre profil.",
-                              "en":  "If a window closes by itself when opening, it reopens in reduced quality; if it closes again, the exact cause is shown. All your DOFUS Touch clones now appear, even those in another profile.",
-                              "es":  "Si una ventana se cierra sola al abrirse, se vuelve a abrir con calidad reducida; si se cierra otra vez, se muestra la causa exacta. Aparecen todos tus clones de DOFUS Touch, incluso los de otro perfil."
-                          }
-            },
     "windows":  {
                     "version":  "0.5.3",
                     "url":  "https://github.com/Lomitall/Lomitall-Downloads/releases/latest/download/Lomitall.exe",
@@ -22,5 +10,17 @@
                                   "en":  "Over Wi-Fi without a cable, the phone or tablet no longer falls asleep during mirroring (black windows).",
                                   "es":  "Por Wi-Fi sin cable, el móvil o la tableta ya no se suspende durante el mirroring (ventanas en negro)."
                               }
-                }
+                },
+    "mac":  {
+                "version":  "0.5.3",
+                "url":  "https://github.com/Lomitall/Lomitall-Downloads/releases/latest/download/Lomitall.dmg",
+                "sha256":  "5a067be6b8cd78cfcf04855e0d99f7bc98158e2bba6723a9387b7a7b636295ed",
+                "size":  3753863,
+                "date":  "2026-12-29",
+                "notes":  {
+                              "fr":  "En Wi-Fi sans câble, le téléphone ou la tablette ne s\u0027endort plus pendant le mirroring (fenêtres noires).",
+                              "en":  "Over Wi-Fi without a cable, the phone or tablet no longer falls asleep during mirroring (black windows).",
+                              "es":  "Por Wi-Fi sin cable, el móvil o la tableta ya no se suspende durante el mirroring (ventanas en negro)."
+                          }
+            }
 }
